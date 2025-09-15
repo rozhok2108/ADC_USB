@@ -1,0 +1,8 @@
+C:/Users/Hp/STM32CubeIDE/workspace_1.10.0/work_new/CMSIS/Include/core_cm4.h:1688:22:__NVIC_EnableIRQ	16	static
+C:/Users/Hp/STM32CubeIDE/workspace_1.10.0/work_new/CMSIS/Include/core_cm4.h:1816:22:__NVIC_SetPriority	16	static
+../Src/main.c:22:6:delay	24	static
+../Src/main.c:27:6:EXTI0_IRQHandler	8	static
+../Src/main.c:46:6:initButton	8	static
+../Src/main.c:80:6:initPorts	4	static
+../Src/main.c:97:6:initADC	8	static
+../Src/main.c:134:5:main	8	static
